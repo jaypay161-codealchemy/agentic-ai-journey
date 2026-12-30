@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760">
+  <defs>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#94a3b8" fill-opacity="0.35"/>
+    </pattern>
+    <marker id="arrInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#14171f"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <!-- Crisp White Drafting Paper Background -->
+  <rect width="1280" height="760" fill="#ffffff"/>
+  <rect width="1280" height="760" fill="url(#dotGrid)"/>
+  <rect x="14" y="14" width="1252" height="732" rx="20" fill="none" stroke="#14171f" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="46" y="38" width="388" height="28" rx="14" fill="#e6f0fa" stroke="#14171f" stroke-width="1.5"/>
+  <text x="240" y="57" text-anchor="middle" fill="#14171f" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">✦ ENGINEERING EVOLUTION MAP · 6 CHAPTERS</text>
+
+  <text x="46" y="106" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="34" font-weight="800">From Prompting LLMs to Shipping Cloud Multi-Agent Systems</text>
+  <!-- Hand-drawn Cobalt marker underline cleanly beneath "Shipping Cloud Multi-Agent" -->
+  <path d="M 480 118 Q 710 113 938 118" fill="none" stroke="#2563eb" stroke-width="4.5" stroke-linecap="round"/>
+  <text x="46" y="142" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="15.5">Every chapter solved a concrete failure mode from the stage before — tested on OpenRouter/Groq/Gemini &amp; Azure OpenAI compatible.</text>
+
+  <!-- ROW 1: CHAPTERS 01, 02, 03 -->
+  <!-- Chapter 1 Shadow + Card -->
+  <rect x="52" y="168" width="368" height="248" rx="16" fill="#14171f"/>
+  <rect x="46" y="162" width="368" height="248" rx="16" fill="#edf0f5" stroke="#14171f" stroke-width="1.8"/>
+  <rect x="64" y="180" width="136" height="24" rx="12" fill="#ffffff" stroke="#14171f" stroke-width="1.3"/>
+  <text x="132" y="196" text-anchor="middle" fill="#14171f" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">CHAPTER 01 · C2–4</text>
+  <text x="64" y="232" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="20" font-weight="800">Grounding &amp; Tool Calling</text>
+  <text x="64" y="258" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">Old Habit: Hoping one prompt knows facts</text>
+  <line x1="64" y1="274" x2="394" y2="274" stroke="#14171f" stroke-opacity="0.2" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="64" y="298" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">SKILL UPGRADED:</text>
+  <text x="64" y="322" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">• Gemini Embeddings + FAISS HR Policy RAG</text>
+  <text x="64" y="344" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">• Explicit "Not in context" refusal prompts</text>
+  <text x="64" y="366" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">• Multi-role tool loop (User / Tech / Biz)</text>
+  <text x="64" y="394" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="11.5">Proof: rag-app.py · feature-eval.py</text>
+
+  <line x1="420" y1="286" x2="450" y2="286" stroke="#14171f" stroke-width="2.4" marker-end="url(#arrInk)"/>
+
+  <!-- Chapter 2 Shadow + Card -->
+  <rect x="462" y="168" width="368" height="248" rx="16" fill="#14171f"/>
+  <rect x="456" y="162" width="368" height="248" rx="16" fill="#e6f0fa" stroke="#14171f" stroke-width="1.8"/>
+  <rect x="474" y="180" width="128" height="24" rx="12" fill="#ffffff" stroke="#14171f" stroke-width="1.3"/>
+  <text x="538" y="196" text-anchor="middle" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">CHAPTER 02 · C5</text>
+  <text x="474" y="232" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="20" font-weight="800">Stateful Control &amp; Parallelism</text>
+  <text x="474" y="258" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">Challenge: Unbounded agents loop &amp; burn</text>
+  <line x1="474" y1="274" x2="804" y2="274" stroke="#14171f" stroke-opacity="0.2" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="474" y="298" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">SKILL UPGRADED:</text>
+  <text x="474" y="322" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">• Compiled LangGraph StateGraph + ToolNode</text>
+  <text x="474" y="344" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">• CrewAI Serial vs Async Parallel timing</text>
+  <text x="474" y="366" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">• Agentic RAG + ReAct + Plan-and-Execute</text>
+  <text x="474" y="394" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="11.5">Proof: langgraph-agent.py · crewai-parallel</text>
+
+  <line x1="830" y1="286" x2="860" y2="286" stroke="#14171f" stroke-width="2.4" marker-end="url(#arrInk)"/>
+
+  <!-- Chapter 3 Shadow + Card -->
+  <rect x="872" y="168" width="364" height="248" rx="16" fill="#14171f"/>
+  <rect x="866" y="162" width="364" height="248" rx="16" fill="#f5efe4" stroke="#14171f" stroke-width="1.8"/>
+  <rect x="884" y="180" width="136" height="24" rx="12" fill="#ffffff" stroke="#14171f" stroke-width="1.3"/>
+  <text x="952" y="196" text-anchor="middle" fill="#92400e" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">CHAPTER 03 · C6–7</text>
+  <text x="884" y="232" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="20" font-weight="800">Protocols: MCP, A2A &amp; n8n</text>
+  <text x="884" y="258" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">Challenge: Brittle N×M tool glue code</text>
+  <line x1="884" y1="274" x2="1210" y2="274" stroke="#14171f" stroke-opacity="0.2" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="884" y="298" fill="#92400e" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">SKILL UPGRADED:</text>
+  <text x="884" y="322" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">• MarketIntel FastMCP (5 tools + $0 test kit)</text>
+  <text x="884" y="344" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">• Distributed A2A JSON-RPC (:9100 ↔ :9101)</text>
+  <text x="884" y="366" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">• AutoGen Compliance + MAF + 11 n8n flows</text>
+  <text x="884" y="394" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="11.5">Proof: mcp-server.py · agent_orchestrator.py</text>
+
+  <!-- Connector Row 1 -> Row 2 -->
+  <path d="M 1048 416 L 1048 442 L 230 442 L 230 468" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="6 4" marker-end="url(#arrBlue)"/>
+
+  <!-- ROW 2: CHAPTERS 04, 05, 06 -->
+  <!-- Chapter 4 Shadow + Card -->
+  <rect x="52" y="480" width="368" height="244" rx="16" fill="#14171f"/>
+  <rect x="46" y="474" width="368" height="244" rx="16" fill="#e4f2eb" stroke="#14171f" stroke-width="1.8"/>
+  <rect x="64" y="492" width="144" height="24" rx="12" fill="#ffffff" stroke="#14171f" stroke-width="1.3"/>
+  <text x="136" y="508" text-anchor="middle" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">CHAPTER 04 · C8–10</text>
+  <text x="64" y="544" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="20" font-weight="800">Trust UX, Eval &amp; Guardrails</text>
+  <text x="64" y="570" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">Challenge: Schemas don't stop PII or bad tools</text>
+  <line x1="64" y1="586" x2="394" y2="586" stroke="#14171f" stroke-opacity="0.2" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="64" y="610" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">SKILL UPGRADED:</text>
+  <text x="64" y="634" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">• 7-Layer Guardrails + live HITL refund pause</text>
+  <text x="64" y="656" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">• AdvisorTrust AI: deterministic confidence</text>
+  <text x="64" y="678" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">• LangSmith A/B, LLM-Judge + LiteLLM failover</text>
+  <text x="64" y="704" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="11.5">Proof: guardrails_langchain.py · app.py</text>
+
+  <line x1="420" y1="596" x2="450" y2="596" stroke="#14171f" stroke-width="2.4" marker-end="url(#arrInk)"/>
+
+  <!-- Chapter 5 (Capstone 1) Shadow + Card -->
+  <rect x="462" y="480" width="368" height="244" rx="16" fill="#14171f"/>
+  <rect x="456" y="474" width="368" height="244" rx="16" fill="#ffffff" stroke="#14171f" stroke-width="2.2"/>
+  <rect x="474" y="492" width="196" height="24" rx="12" fill="#e4f2eb" stroke="#14171f" stroke-width="1.3"/>
+  <text x="572" y="508" text-anchor="middle" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">CHAPTER 05 · CAPSTONE 1</text>
+  <text x="474" y="544" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="20" font-weight="800">Dual GTM System Benchmark</text>
+  <text x="474" y="570" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">Built BOTH n8n &amp; CrewAI on 1 FastMCP server</text>
+  <line x1="474" y1="586" x2="804" y2="586" stroke="#14171f" stroke-opacity="0.2" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="474" y="610" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">VERIFIED EVIDENCE:</text>
+  <text x="474" y="634" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5" font-weight="600">• n8n: 1.58 min · $0.0064 · 0 broken links</text>
+  <text x="474" y="656" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5" font-weight="600">• CrewAI: 2.05m · $0.0271 · 100% RQ (4/4)</text>
+  <text x="474" y="678" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">• EV-ID ledger · Google Docs audit · 14/14 tests</text>
+  <text x="474" y="704" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">✓ Official Program Completion Capstone</text>
+
+  <line x1="830" y1="596" x2="860" y2="596" stroke="#14171f" stroke-width="2.4" marker-end="url(#arrInk)"/>
+
+  <!-- Chapter 6 (Capstone 2 AWS) Shadow + Card -->
+  <rect x="872" y="480" width="364" height="244" rx="16" fill="#14171f"/>
+  <rect x="866" y="474" width="364" height="244" rx="16" fill="#ffffff" stroke="#14171f" stroke-width="2.2"/>
+  <rect x="884" y="492" width="218" height="24" rx="12" fill="#e6f0fa" stroke="#14171f" stroke-width="1.3"/>
+  <text x="993" y="508" text-anchor="middle" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">CHAPTER 06 · AWS CAPSTONE 2</text>
+  <text x="884" y="544" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="20" font-weight="800">Live AWS Cloud Deployment</text>
+  <text x="884" y="570" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">Self-driven production deployment on AWS</text>
+  <line x1="884" y1="586" x2="1210" y2="586" stroke="#14171f" stroke-opacity="0.2" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="884" y="610" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">VERIFIED EVIDENCE:</text>
+  <text x="884" y="634" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5" font-weight="600">• Bedrock AgentCore ARM64 + Secrets Mgr</text>
+  <text x="884" y="656" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5" font-weight="600">• Cognito PKCE bridge + STM/LTM (15/15)</text>
+  <text x="884" y="678" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="13.5">• Bedrock Guardrails + Lightsail Caddy HTTPS</text>
+  <text x="884" y="704" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">✓ Additional Self-Driven Cloud Capstone</text>
+</svg>

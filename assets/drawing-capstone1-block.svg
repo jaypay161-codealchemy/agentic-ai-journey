@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <pattern id="gC1" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#94a3b8" fill-opacity="0.35"/>
+    </pattern>
+    <marker id="cInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#14171f"/>
+    </marker>
+    <marker id="cBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#ffffff"/>
+  <rect width="1280" height="720" fill="url(#gC1)"/>
+  <rect x="14" y="14" width="1252" height="692" rx="20" fill="none" stroke="#14171f" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="46" y="36" width="490" height="28" rx="14" fill="#e4f2eb" stroke="#14171f" stroke-width="1.4"/>
+  <text x="291" y="55" text-anchor="middle" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">✦ BLOCK DIAGRAM · CAPSTONE 1 (PROGRAM COMPLETION)</text>
+  <text x="46" y="102" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="32" font-weight="800">Dual-Implementation 4-Agent GTM System on One Shared FastMCP Server</text>
+  <text x="46" y="130" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="15">Same PulseOps AI brief · Tested on OpenRouter gpt-4.1-mini (Azure-ready) · Measured head-to-head across n8n &amp; CrewAI Flows</text>
+
+  <!-- Input Block -->
+  <rect x="52" y="180" width="166" height="148" rx="14" fill="#14171f"/>
+  <rect x="46" y="174" width="166" height="148" rx="14" fill="#edf0f5" stroke="#14171f" stroke-width="1.6"/>
+  <text x="64" y="204" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">INPUT BRIEF</text>
+  <text x="64" y="230" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="800">PulseOps AI</text>
+  <text x="64" y="252" fill="#334155" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5">• Golden JSON fixture</text>
+  <text x="64" y="272" fill="#334155" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5">• n8n Webhook trigger</text>
+  <text x="64" y="292" fill="#334155" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5">• Streamlit chat input</text>
+
+  <line x1="216" y1="248" x2="246" y2="248" stroke="#14171f" stroke-width="2.4" marker-end="url(#cInk)"/>
+
+  <!-- 4-Agent Pipeline Container -->
+  <rect x="252" y="150" width="760" height="202" rx="18" fill="#e8eef6" stroke="#14171f" stroke-width="1.8"/>
+  <text x="272" y="176" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">4-AGENT SEQUENTIAL PIPELINE (IMPLEMENTED TWICE: SCOPE 1 n8n + SCOPE 2 CREWAI FLOWS)</text>
+
+  <rect x="272" y="194" width="166" height="138" rx="12" fill="#ffffff" stroke="#14171f" stroke-width="1.6"/>
+  <text x="286" y="218" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">① ORCHESTRATOR</text>
+  <text x="286" y="242" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="800">Head Planner</text>
+  <text x="286" y="266" fill="#334155" font-family="system-ui, Segoe UI, sans-serif" font-size="12">Breaks brief into</text>
+  <text x="286" y="284" fill="#334155" font-family="system-ui, Segoe UI, sans-serif" font-size="12">RQ1..RQ4 + search</text>
+  <text x="286" y="302" fill="#334155" font-family="system-ui, Segoe UI, sans-serif" font-size="12">queries &amp; 9-sec schema</text>
+
+  <line x1="438" y1="263" x2="458" y2="263" stroke="#14171f" stroke-width="2.2" marker-end="url(#cInk)"/>
+
+  <rect x="464" y="194" width="168" height="138" rx="12" fill="#f5efe4" stroke="#14171f" stroke-width="1.6"/>
+  <text x="478" y="218" fill="#92400e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">② FINDER</text>
+  <text x="478" y="242" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="800">Research Agent</text>
+  <text x="478" y="266" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12">Calls FastMCP tools,</text>
+  <text x="478" y="284" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12">records EV-XXXXXXXX</text>
+  <text x="478" y="302" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12">&amp; drops broken URLs</text>
+
+  <line x1="632" y1="263" x2="652" y2="263" stroke="#14171f" stroke-width="2.2" marker-end="url(#cInk)"/>
+
+  <rect x="658" y="194" width="162" height="138" rx="12" fill="#ffffff" stroke="#14171f" stroke-width="1.6"/>
+  <text x="672" y="218" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">③ SENSE-MAKER</text>
+  <text x="672" y="242" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="800">Analyst Agent</text>
+  <text x="672" y="266" fill="#334155" font-family="system-ui, Segoe UI, sans-serif" font-size="12">Competitor Table,</text>
+  <text x="672" y="284" fill="#334155" font-family="system-ui, Segoe UI, sans-serif" font-size="12">Pricing, SWOT, 4P/7P</text>
+  <text x="672" y="302" fill="#334155" font-family="system-ui, Segoe UI, sans-serif" font-size="12">+ [DATA GAP] tags</text>
+
+  <line x1="820" y1="263" x2="840" y2="263" stroke="#14171f" stroke-width="2.2" marker-end="url(#cInk)"/>
+
+  <rect x="846" y="194" width="150" height="138" rx="12" fill="#e4f2eb" stroke="#14171f" stroke-width="1.6"/>
+  <text x="860" y="218" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">④ STRATEGIST</text>
+  <text x="860" y="242" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="800">Strategy Agent</text>
+  <text x="860" y="266" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12">9-section GTM Plan,</text>
+  <text x="860" y="284" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12">30/60/90-day math</text>
+  <text x="860" y="302" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12">&amp; verified URLs</text>
+
+  <line x1="1012" y1="248" x2="1044" y2="248" stroke="#14171f" stroke-width="2.4" marker-end="url(#cInk)"/>
+
+  <!-- Output & Read-Back Validation Block -->
+  <rect x="1056" y="156" width="180" height="202" rx="16" fill="#14171f"/>
+  <rect x="1050" y="150" width="180" height="202" rx="16" fill="#e4f2eb" stroke="#14171f" stroke-width="1.8"/>
+  <text x="1066" y="178" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">⑤ PUBLISH &amp; AUDIT</text>
+  <text x="1066" y="206" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="800">Docs Writer</text>
+  <text x="1066" y="232" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5">• Unicode PUA HTML</text>
+  <text x="1066" y="252" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5">• Native Google Doc</text>
+  <text x="1066" y="272" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5">• API Read-Back Audit</text>
+  <text x="1066" y="292" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5">• PDF + JSONL Logs</text>
+  <rect x="1066" y="308" width="148" height="28" rx="8" fill="#14171f"/>
+  <text x="1140" y="327" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">0 DRIFT VIOLATIONS</text>
+
+  <!-- Bidirectional arrows Research <-> FastMCP -->
+  <line x1="548" y1="332" x2="548" y2="394" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="5 4" marker-end="url(#cBlue)"/>
+  <line x1="568" y1="398" x2="568" y2="338" stroke="#14171f" stroke-width="2.4" stroke-dasharray="5 4" marker-end="url(#cInk)"/>
+
+  <!-- Shared FastMCP Research Server Block -->
+  <rect x="52" y="410" width="690" height="146" rx="16" fill="#14171f"/>
+  <rect x="46" y="404" width="690" height="146" rx="16" fill="#ffffff" stroke="#14171f" stroke-width="1.8"/>
+  <text x="66" y="432" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="12.2" font-weight="700">SHARED INFRASTRUCTURE · DOCKERIZED FASTMCP SERVER (localhost:8000 · SSE / REST)</text>
+
+  <rect x="66" y="448" width="206" height="84" rx="10" fill="#e6f0fa" stroke="#14171f" stroke-width="1.3"/>
+  <text x="80" y="472" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">serpapi_search</text>
+  <text x="80" y="494" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12">24h TTL cache · key rotation</text>
+  <text x="80" y="514" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12">SHA-256 deterministic EV-ID</text>
+
+  <rect x="288" y="448" width="214" height="84" rx="10" fill="#f5efe4" stroke="#14171f" stroke-width="1.3"/>
+  <text x="302" y="472" fill="#92400e" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">fetch_page_snapshot</text>
+  <text x="302" y="494" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12">Clean text ≤ 2,500 chars</text>
+  <text x="302" y="514" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12">Timestamped disk archive</text>
+
+  <rect x="518" y="448" width="198" height="84" rx="10" fill="#e4f2eb" stroke="#14171f" stroke-width="1.3"/>
+  <text x="532" y="472" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">verify_links</text>
+  <text x="532" y="494" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12">Concurrent HTTP probe</text>
+  <text x="532" y="514" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12">Enforces 0% broken links</text>
+
+  <!-- Guardrails Block -->
+  <rect x="764" y="410" width="470" height="146" rx="16" fill="#14171f"/>
+  <rect x="758" y="404" width="470" height="146" rx="16" fill="#f5efe4" stroke="#14171f" stroke-width="1.8"/>
+  <text x="778" y="432" fill="#92400e" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">VERIFICATION &amp; COST GUARDRAILS</text>
+  <text x="778" y="460" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="13.2">• EvidenceLedger cross-checks every claim against tool calls</text>
+  <text x="778" y="484" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="13.2">• Exponential backoff retries + BUDGET_CAP_USD ($1.00)</text>
+  <text x="778" y="508" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="13.2">• 14/14 pytest unit/flow tests + 12/12 golden checks</text>
+  <text x="778" y="532" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="11.8" font-weight="700">Tested on OpenRouter · Azure OpenAI compatible</text>
+
+  <!-- Bottom Empirical Comparison Strip -->
+  <rect x="46" y="576" width="584" height="104" rx="14" fill="#e6f0fa" stroke="#14171f" stroke-width="1.7"/>
+  <text x="66" y="604" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">SCOPE 1 · n8n VISUAL DAG (VERIFIED RUN)</text>
+  <text x="66" y="634" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="19" font-weight="800">1.58 min · $0.0064 · 100% Primary · 0 Broken</text>
+  <text x="66" y="660" fill="#334155" font-family="system-ui, Segoe UI, sans-serif" font-size="13.2">Best for visual debugging, webhook triggers &amp; built-in OAuth workflows</text>
+
+  <rect x="646" y="576" width="584" height="104" rx="14" fill="#e4f2eb" stroke="#14171f" stroke-width="1.7"/>
+  <text x="666" y="604" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">SCOPE 2 · CREWAI FLOWS + STREAMLIT (VERIFIED RUN)</text>
+  <text x="666" y="634" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="19" font-weight="800">2.05 min · $0.0271 (45,229 tok) · 100% RQ (4/4)</text>
+  <text x="666" y="660" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="13.2">Best for typed Pydantic state, exact token telemetry, CI testing &amp; Streamlit UX</text>
+</svg>

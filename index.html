@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Er. Jayesh Pawade — Agentic AI &amp; Multi-Agent Systems Learning Journey</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%23e6f0fa' stroke='%2314171f' stroke-width='4'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='800' fill='%2314171f'%3EAI%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="First-person engineering learning journey across 6 chapters, 60+ hands-on labs, 5 architectural block diagrams, and 2 verified capstones (GTM Multi-Agent + AWS Bedrock AgentCore)." />
+
+  <!-- Open Graph / LinkedIn Rich Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jaypay161-codealchemy.github.io/agentic-ai-journey/" />
+  <meta property="og:title" content="Er. Jayesh Pawade — From Prompting to Shipping Production Multi-Agent &amp; Cloud AI" />
+  <meta property="og:description" content="6-chapter engineering learning story with Sketchbook block diagrams, real benchmarks (n8n vs CrewAI on FastMCP), AWS Bedrock AgentCore deployment, 7-layer guardrails &amp; sanitized code." />
+  <meta property="og:image" content="https://jaypay161-codealchemy.github.io/agentic-ai-journey/assets/og-evolution-map.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Er. Jayesh Pawade — Agentic AI &amp; Multi-Agent Systems Learning Journey" />
+  <meta name="twitter:description" content="6 chapters, 5 architectural block diagrams, 60+ hands-on labs &amp; 2 verified capstones (GTM Multi-Agent + AWS Bedrock AgentCore)." />
+  <meta name="twitter:image" content="https://jaypay161-codealchemy.github.io/agentic-ai-journey/assets/og-evolution-map.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=15" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Portfolio Home">
+        <span class="brand-mark" id="brand-initials">AI</span>
+        <span class="brand-text">
+          <strong id="brand-name">Agentic AI Portfolio</strong>
+          <small>IIT Patna × Simplilearn Journey</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#story">Story</a>
+        <a href="#capstones">Capstones</a>
+        <a href="#architecture">Diagrams</a>
+        <a href="#projects">Deep Dives</a>
+        <a href="#stack">Skills</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a id="nav-github" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
+        <a id="nav-linkedin" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">LinkedIn</a>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" type="button" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="20" height="20"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-nav" class="mobile-nav hidden">
+      <a href="#story">6-Chapter Learning Story</a>
+      <a href="#capstones">Completed Capstones (2)</a>
+      <a href="#architecture">Interactive Block Diagrams</a>
+      <a href="#projects">8 Engineering Deep Dives</a>
+      <a href="#stack">Skills Upgraded &amp; Connect</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- BAND 1: HERO (Cool Steel Blue #e8eef6) -->
+    <section class="band band-steel hero-band">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="ink-pill">
+            <span class="pill-star" aria-hidden="true">✦</span>
+            <span id="hero-institution">Learning Journal &amp; Engineering Notebook · IIT Patna × Simplilearn</span>
+          </div>
+
+          <h1 class="hero-title">
+            How I Upgraded From Prompting to
+            <span class="ink-underline">
+              Shipping Production
+              <svg class="underline-svg" viewBox="0 0 320 18" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M 4 13 Q 160 3 316 12" fill="none" stroke="#2563eb" stroke-width="5.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+            Multi-Agent &amp; Cloud AI
+          </h1>
+
+          <p class="hero-lead" id="hero-tagline">
+            A transparent notebook of my evolution across 60+ hands-on labs, architectural block diagrams, and 2 end-to-end capstones—capturing what broke, what clicked, and how I now design reliable Agentic AI &amp; Cloud systems. Explore the story, dive into the diagrams, and reach out if any of these ideas spark a conversation about what you’re building.
+          </p>
+
+          <div class="hero-meta">
+            <span class="meta-chip" id="hero-role">Agentic AI Systems Builder &amp; Cloud-Ready AI Engineer</span>
+            <span class="meta-chip meta-chip-cobalt" id="hero-cohort">6 Chapters · 2 Verified Capstones · OpenRouter &amp; Azure-Ready</span>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#story" class="btn btn-primary">
+              Read My 6-Chapter Story
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="16" height="16"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+            </a>
+            <a href="#capstones" class="btn btn-outline">Inspect 2 Capstones</a>
+            <a id="hero-cert-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-soft hidden">View Credential ↗</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Rotating Circular Engineering Stamp (Meelo-inspired masculine badge) -->
+          <div class="stamp-badge" aria-hidden="true">
+            <svg class="stamp-ring" viewBox="0 0 116 116">
+              <defs>
+                <path id="stampCircle" d="M 58,58 m -42,0 a 42,42 0 1,1 84,0 a 42,42 0 1,1 -84,0"/>
+              </defs>
+              <circle cx="58" cy="58" r="55" fill="#ffffff" stroke="#14171f" stroke-width="2"/>
+              <text fill="#14171f" font-family="JetBrains Mono, monospace" font-size="8.7" font-weight="700" letter-spacing="1.25">
+                <textPath href="#stampCircle">2 VERIFIED CAPSTONES • AWS + AGENTIC AI • </textPath>
+              </text>
+            </svg>
+            <span class="stamp-core">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.2" width="22" height="22">
+                <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/>
+              </svg>
+            </span>
+          </div>
+
+          <div class="sketch-frame">
+            <div class="sketch-frame-bar">
+              <span class="dot-group" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="frame-file">evolution-map.blueprint · 6 chapters</span>
+              <button class="expand-btn hero-zoom-btn" type="button">Expand ⤢</button>
+            </div>
+            <div class="sketch-stage">
+              <img src="assets/drawing-evolution-map.svg" alt="My 6-Chapter Engineering Evolution Map from Prompting to AWS Cloud Multi-Agent Systems" class="hero-zoom-img" data-caption="My 6-Chapter Engineering Evolution Map — Every stage solved a concrete failure mode from the stage before" />
+            </div>
+            <div class="sketch-caption-bar">
+              <span class="cap-tag ice">6-Chapter Skill Map</span>
+              <span class="cap-tag sage">Block Diagrams &amp; Code Proof</span>
+              <span class="cap-tag sand">n8n · CrewAI · AWS AgentCore</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 2: OVERLAPPING METRICS BRIDGE + 4 UPGRADED ENGINEERING PILLARS (Pure White #ffffff) -->
+    <section class="band band-white band-has-bridge" id="shifts">
+      <div class="container">
+        <!-- Overlapping White Bridge Card #1 -->
+        <div class="bridge-card metrics-bridge" id="metrics-grid"></div>
+
+        <!-- 4 Upgraded Pillars -->
+        <div class="section-head centered">
+          <div class="ink-pill pill-ice">
+            <span class="pill-star" aria-hidden="true">✦</span>
+            <span>HOW MY THINKING CHANGED</span>
+          </div>
+          <div class="title-with-doodles">
+            <svg class="doodle-mark" viewBox="0 0 36 36" fill="none" stroke="#14171f" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M18 4v9M6 18h9M9 9l6 6"/>
+            </svg>
+            <h2>4 Engineering Shifts Behind Every System I Build</h2>
+            <svg class="doodle-mark" viewBox="0 0 36 36" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M18 4v9M30 18h-9M27 9l-6 6"/>
+            </svg>
+          </div>
+          <p class="section-sub">
+            Real growth shows up in the design habits that repeat across every lab, protocol server, guardrail stack, and cloud deployment.
+          </p>
+        </div>
+
+        <div class="diff-grid" id="diff-grid"></div>
+      </div>
+    </section>
+
+    <!-- BAND 3: 6-CHAPTER STORYTELLING JOURNEY (Cool Steel Blue #e8eef6) -->
+    <section class="band band-steel band-before-bridge" id="story">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <div class="ink-pill">
+              <span class="pill-star" aria-hidden="true">✦</span>
+              <span>FIRST-PERSON LEARNING STORY</span>
+            </div>
+            <h2>The 6 Chapters That Changed How I Build AI Systems</h2>
+            <p class="section-sub">
+              Rather than listing a syllabus, here is the honest progression of how my engineering thinking evolved—what I assumed before each stage, what broke when I tested real code, the block diagrams I built to solve it, and the proof artifacts behind every skill.
+            </p>
+          </div>
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="16" height="16"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="story-search" type="search" placeholder="Filter chapters or labs (MCP, AWS, A2A, RAG)..." aria-label="Filter learning journey chapters and labs" />
+          </div>
+        </div>
+
+        <div class="story-timeline" id="story-chapters"></div>
+      </div>
+    </section>
+
+    <!-- BAND 4: PORTABILITY BRIDGE + COMPLETED CAPSTONES (Pure White #ffffff) -->
+    <section class="band band-white band-has-bridge" id="capstones">
+      <div class="container">
+        <!-- Overlapping White Bridge Card #2 (Portability Manifesto) -->
+        <div class="bridge-card manifesto-bridge">
+          <div class="manifesto-left">
+            <div class="ink-pill pill-sand">
+              <span class="pill-star" aria-hidden="true">✦</span>
+              <span>MULTI-PROVIDER PORTABILITY STANDARD</span>
+            </div>
+            <h3>Built vendor-agnostic from day one</h3>
+            <p>
+              Every course lab and capstone was tested end-to-end using <strong>OpenRouter</strong> (alongside <strong>Groq</strong> &amp; <strong>Google Gemini</strong>) across Windows, Linux, and AWS—while preserving clean OpenAI-compatible interfaces directly capable of running with <strong>Azure OpenAI API keys</strong>.
+            </p>
+          </div>
+          <div class="manifesto-checks">
+            <span>✓ OpenRouter Tested</span>
+            <span>✓ Azure OpenAI Compatible</span>
+            <span>✓ Zero Hardcoded Secrets</span>
+            <span>✓ Automated Unit &amp; Golden Tests</span>
+          </div>
+        </div>
+
+        <div class="section-head centered">
+          <div class="ink-pill pill-sage">
+            <span class="pill-star" aria-hidden="true">✦</span>
+            <span>VERIFIED PRODUCTION DELIVERABLES · 2 CAPSTONES</span>
+          </div>
+          <h2>Completed Capstone Projects</h2>
+          <p class="section-sub">
+            Two verified end-to-end systems: the official <strong>Program Completion GTM Capstone</strong> (built twice to benchmark n8n vs. CrewAI Flows on one shared FastMCP server) and an <strong>Additional Self-Driven AWS Cloud Deployment Capstone</strong> running live on Amazon Bedrock AgentCore, Cognito PKCE, STM/LTM Memory, and AWS Lightsail.
+          </p>
+        </div>
+
+        <div class="capstones-stack" id="capstones-grid"></div>
+      </div>
+    </section>
+
+    <!-- BAND 5: INTERACTIVE BLOCK DIAGRAM LAB (Cool Steel Blue #e8eef6) -->
+    <section class="band band-steel" id="architecture">
+      <div class="container">
+        <div class="section-head centered">
+          <div class="ink-pill">
+            <span class="pill-star" aria-hidden="true">✦</span>
+            <span>INTERACTIVE SYSTEM BLUEPRINTS · 7 DIAGRAMS</span>
+          </div>
+          <h2>Explore the Architectures Under the Hood</h2>
+          <p class="section-sub">
+            Pick any blueprint below and click individual nodes on the drafting board to inspect the exact runtime constraints, protocols, and design trade-offs implemented in code.
+          </p>
+        </div>
+
+        <div class="arch-tabs" id="arch-tabs" role="tablist" aria-label="Architecture Blueprints"></div>
+
+        <div class="arch-workspace">
+          <div class="arch-canvas-card">
+            <div class="arch-canvas-header">
+              <div>
+                <h3 id="arch-title">Architecture Blueprint</h3>
+                <p id="arch-subtitle"></p>
+              </div>
+              <span class="hint-badge">Click any node ↘</span>
+            </div>
+            <div class="svg-stage" id="arch-svg-stage"></div>
+            <p class="arch-summary" id="arch-summary"></p>
+          </div>
+
+          <aside class="arch-inspector" aria-live="polite">
+            <span class="inspector-eyebrow">Component Inspector</span>
+            <div id="inspector-badge" class="inspector-badge">Selected Node</div>
+            <h4 id="inspector-title">Select a component</h4>
+            <p id="inspector-sub" class="inspector-sub"></p>
+            <p id="inspector-detail" class="inspector-detail"></p>
+            <div class="inspector-footer">
+              <span>Switch tabs above to inspect Capstone 1, AWS AgentCore, 7-Layer Guardrails, MCP, A2A &amp; HITL UX.</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 6: 8 FOCUSED ENGINEERING DEEP DIVES (Pure White #ffffff) -->
+    <section class="band band-white" id="projects">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <div class="ink-pill pill-ice">
+              <span class="pill-star" aria-hidden="true">✦</span>
+              <span>HANDS-ON ENGINEERING DEEP DIVES</span>
+            </div>
+            <h2>8 Flagship Systems &amp; Sanitized Code Proofs</h2>
+            <p class="section-sub">
+              Filter by domain and open any card to inspect the engineering problem, system architecture, product UX takeaway, and real sanitized Python code.
+            </p>
+          </div>
+          <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filter projects by domain">
+            <button class="filter-pill active" data-filter="all" type="button">All (8)</button>
+            <button class="filter-pill" data-filter="trust-safety" type="button">Trust &amp; Safety</button>
+            <button class="filter-pill" data-filter="protocols" type="button">MCP Protocols</button>
+            <button class="filter-pill" data-filter="multi-agent" type="button">Multi-Agent</button>
+            <button class="filter-pill" data-filter="rag-observability" type="button">RAG &amp; LLMOps</button>
+            <button class="filter-pill" data-filter="production" type="button">Gateways</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- BAND 7: SKILLS UPGRADED + TOOLS STRIP + ROADMAP & CONNECT (Cool Steel Blue #e8eef6) -->
+    <section class="band band-steel" id="stack">
+      <div class="container">
+        <div class="section-head centered">
+          <div class="ink-pill">
+            <span class="pill-star" aria-hidden="true">✦</span>
+            <span>VERIFIED HANDS-ON STACK</span>
+          </div>
+          <h2>Skills Upgraded &amp; Production Tooling</h2>
+          <p class="section-sub">
+            Every framework, agent protocol, and AWS cloud service below was directly implemented, debugged, and verified in working labs or capstone deployments.
+          </p>
+        </div>
+
+        <div class="stack-grid" id="stack-grid"></div>
+      </div>
+
+      <!-- Crisp Horizontal Tools Strip (Meelo-inspired calm architectural bar) -->
+      <div class="tools-strip" aria-label="Core Verified Tooling">
+        <div class="container tools-strip-inner">
+          <span>LangGraph</span><i aria-hidden="true">✦</i>
+          <span>CrewAI Flows</span><i aria-hidden="true">✦</i>
+          <span>AutoGen &amp; MAF</span><i aria-hidden="true">✦</i>
+          <span>FastMCP</span><i aria-hidden="true">✦</i>
+          <span>A2A Protocol</span><i aria-hidden="true">✦</i>
+          <span>n8n Docker</span><i aria-hidden="true">✦</i>
+          <span>Bedrock AgentCore</span><i aria-hidden="true">✦</i>
+          <span>Cognito PKCE</span><i aria-hidden="true">✦</i>
+          <span>AWS Lightsail</span><i aria-hidden="true">✦</i>
+          <span>LangSmith</span><i aria-hidden="true">✦</i>
+          <span>LiteLLM</span><i aria-hidden="true">✦</i>
+          <span>FAISS RAG</span>
+        </div>
+      </div>
+
+      <!-- Roadmap + Connect Card -->
+      <div class="container roadmap-layout" id="roadmap">
+        <div class="roadmap-col">
+          <div class="ink-pill pill-sage">
+            <span class="pill-star" aria-hidden="true">✦</span>
+            <span>END-TO-END EXECUTION LOG</span>
+          </div>
+          <h2>Program Milestones Completed</h2>
+          <p class="section-sub">
+            All 5 milestones across the IIT Patna × Simplilearn program plus the self-driven AWS cloud deployment capstone—verified from start to finish.
+          </p>
+          <div class="roadmap-list" id="roadmap-list"></div>
+        </div>
+
+        <div class="connect-card">
+          <!-- Monoline Paper Plane Sketch Doodle (Meelo-inspired) -->
+          <svg class="plane-doodle" viewBox="0 0 110 68" fill="none" aria-hidden="true">
+            <path d="M 6 54 Q 26 42 40 48 Q 52 53 60 36" stroke="#2563eb" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
+            <path d="M 66 32 L 102 10 L 84 48 L 76 36 Z" fill="#e6f0fa" stroke="#14171f" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M 102 10 L 76 36 L 75 46 L 82 40" stroke="#14171f" stroke-width="1.8" stroke-linejoin="round"/>
+          </svg>
+
+          <div class="ink-pill pill-ice">
+            <span class="pill-star" aria-hidden="true">✦</span>
+            <span>CURIOUS TO EXPLORE FURTHER?</span>
+          </div>
+          <h3>Let’s Exchange Ideas &amp; Build Something Meaningful</h3>
+          <p>
+            If any architecture, benchmark, or lesson from this journey sparked an idea—or made you curious about how multi-agent systems, guardrails, and cloud AI could add value to what you’re building—I’d genuinely love to connect and talk through it.
+          </p>
+
+          <div class="connect-actions">
+            <a id="cta-linkedin" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Connect on LinkedIn ↗</a>
+            <a id="cta-repo" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Explore on GitHub</a>
+            <a id="cta-email" href="#" class="btn btn-soft hidden">Send an Email</a>
+          </div>
+
+          <div class="hygiene-note">
+            <strong>Security &amp; Attribution Standard:</strong> All showcased code snippets are sanitized (zero API keys, AWS credentials, or <code class="inline-code">.env</code> secrets), and official course slide PDFs remain private—presenting original summaries, architectural block diagrams, and verified build reflections.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong id="footer-name">Agentic AI Portfolio</strong> · Documenting the
+        <span id="footer-program">Professional Certificate Program in Agentic AI &amp; Multi-Agent Systems</span>
+        (<span id="footer-inst">Vishlesan I-Hub, TIH of IIT Patna × Simplilearn</span>).
+      </p>
+      <div class="footer-links">
+        <a href="#top" class="btn btn-outline btn-xs">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Deep-Dive Modal -->
+  <div id="project-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-course" id="modal-course"></span>
+          <h3 id="modal-title"></h3>
+          <p id="modal-subtitle"></p>
+        </div>
+        <button id="modal-close" class="icon-btn" type="button" aria-label="Close case study">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="20" height="20"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-metrics" id="modal-metrics"></div>
+
+        <div class="modal-two-col">
+          <div class="modal-panel panel-mist">
+            <h4>The Engineering Problem</h4>
+            <p id="modal-problem"></p>
+          </div>
+          <div class="modal-panel panel-ice">
+            <h4>System Solution Built</h4>
+            <p id="modal-solution"></p>
+          </div>
+        </div>
+
+        <div class="modal-panel panel-sage">
+          <h4>Product, UX &amp; Business Impact</h4>
+          <p id="modal-product"></p>
+        </div>
+
+        <div class="modal-section">
+          <h4>Execution Flow</h4>
+          <ol class="flow-steps" id="modal-flow"></ol>
+        </div>
+
+        <div class="modal-section">
+          <div class="code-header">
+            <span id="modal-code-title">Key Implementation Snippet</span>
+            <button id="copy-code-btn" class="btn btn-outline btn-xs" type="button">Copy Code</button>
+          </div>
+          <pre class="code-block"><code id="modal-code"></code></pre>
+        </div>
+
+        <div class="modal-footer-bar">
+          <div class="tag-row" id="modal-tags"></div>
+          <a id="modal-video-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm hidden">
+            Watch Video Demo ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for Full-Resolution Diagrams & Screenshots -->
+  <div id="lightbox-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Full resolution preview">
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <span id="lightbox-caption">Architecture Capture</span>
+        <button id="lightbox-close" class="icon-btn" type="button" aria-label="Close image preview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="20" height="20"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="Full resolution preview" />
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js?v=15"></script>
+  <script src="app.js?v=15"></script>
+</body>
+</html>

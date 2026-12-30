@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <pattern id="gAws" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#94a3b8" fill-opacity="0.35"/>
+    </pattern>
+    <marker id="wInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#14171f"/>
+    </marker>
+    <marker id="wBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#ffffff"/>
+  <rect width="1280" height="720" fill="url(#gAws)"/>
+  <rect x="14" y="14" width="1252" height="692" rx="20" fill="none" stroke="#14171f" stroke-width="2"/>
+
+  <!-- Top Header Pills -->
+  <rect x="44" y="34" width="388" height="30" rx="15" fill="#e6f0fa" stroke="#14171f" stroke-width="1.4"/>
+  <text x="238" y="54" text-anchor="middle" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="12.2" font-weight="700">✦ CAPSTONE 2 · AWS CLOUD DEPLOYMENT</text>
+
+  <rect x="860" y="34" width="180" height="30" rx="15" fill="#ffffff" stroke="#14171f" stroke-width="1.4"/>
+  <text x="950" y="54" text-anchor="middle" fill="#14171f" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">AWS ap-southeast-2</text>
+
+  <rect x="1054" y="34" width="182" height="30" rx="15" fill="#e4f2eb" stroke="#14171f" stroke-width="1.4"/>
+  <text x="1145" y="54" text-anchor="middle" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">✓ 5 PHASES VERIFIED</text>
+
+  <text x="44" y="106" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="33" font-weight="800">Amazon Bedrock AgentCore Production Architecture</text>
+  <text x="44" y="136" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="15.5">Public HTTPS Lightsail + Caddy · Cognito OAuth2 PKCE · ARM64 LangGraph Runtime · STM/LTM Memory · Fail-Closed Guardrails</text>
+
+  <!-- ZONE 1: Public Edge & Auth -->
+  <rect x="50" y="176" width="340" height="384" rx="18" fill="#14171f"/>
+  <rect x="44" y="170" width="340" height="384" rx="18" fill="#f5efe4" stroke="#14171f" stroke-width="1.8"/>
+  <text x="66" y="200" fill="#92400e" font-family="ui-monospace, Consolas, monospace" font-size="12.2" font-weight="700">① PUBLIC EDGE · AWS LIGHTSAIL</text>
+
+  <rect x="66" y="218" width="296" height="84" rx="12" fill="#ffffff" stroke="#14171f" stroke-width="1.5"/>
+  <text x="84" y="246" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="16.5" font-weight="800">Caddy HTTPS Reverse Proxy</text>
+  <text x="84" y="268" fill="#92400e" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">Public Port :8080 · /_stcore/health</text>
+  <text x="84" y="288" fill="#334155" font-family="system-ui, Segoe UI, sans-serif" font-size="12.2">Routes /callback → :8765 · UI/WS → :8501</text>
+
+  <rect x="66" y="324" width="296" height="96" rx="12" fill="#e6f0fa" stroke="#14171f" stroke-width="1.5"/>
+  <text x="84" y="352" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="800">Amazon Cognito + PKCE Bridge</text>
+  <text x="84" y="374" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="11.8" font-weight="700">local_oauth_bridge.py (127.0.0.1:8765)</text>
+  <text x="84" y="396" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12.2">One-time OAuth state · JWT claim validation</text>
+  <text x="84" y="412" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5">Public client · No client secret · Zero token logs</text>
+
+  <rect x="66" y="442" width="296" height="92" rx="12" fill="#ffffff" stroke="#14171f" stroke-width="1.5"/>
+  <text x="84" y="470" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="800">Streamlit Authenticated Portal</text>
+  <text x="84" y="492" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="12">Private 127.0.0.1:8501 · Scale = 1</text>
+  <text x="84" y="514" fill="#334155" font-family="system-ui, Segoe UI, sans-serif" font-size="12.2">Forwards Bearer JWT + session_id UUID</text>
+
+  <line x1="214" y1="302" x2="214" y2="320" stroke="#14171f" stroke-width="2" marker-end="url(#wInk)"/>
+  <line x1="214" y1="420" x2="214" y2="438" stroke="#14171f" stroke-width="2" marker-end="url(#wInk)"/>
+
+  <!-- Arrow Zone 1 -> Zone 2 -->
+  <line x1="388" y1="364" x2="438" y2="364" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#wBlue)"/>
+  <text x="413" y="350" text-anchor="middle" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">JWT</text>
+
+  <!-- ZONE 2: Amazon Bedrock AgentCore Runtime -->
+  <rect x="450" y="176" width="386" height="384" rx="18" fill="#14171f"/>
+  <rect x="444" y="170" width="386" height="384" rx="18" fill="#e6f0fa" stroke="#14171f" stroke-width="1.8"/>
+  <text x="466" y="200" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="12.2" font-weight="700">② CORE RUNTIME · BEDROCK AGENTCORE</text>
+
+  <rect x="466" y="218" width="342" height="62" rx="11" fill="#e4f2eb" stroke="#14171f" stroke-width="1.5"/>
+  <text x="484" y="244" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="15.5" font-weight="800">Cognito JWT Authorizer &amp; Actor Binding</text>
+  <text x="484" y="266" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="11.8" font-weight="700">actorId = "u_" + sha256(jwt.sub)[:32]</text>
+
+  <rect x="466" y="300" width="342" height="122" rx="12" fill="#ffffff" stroke="#14171f" stroke-width="1.7"/>
+  <text x="484" y="328" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="17.5" font-weight="800">LangGraph Research Assistant</text>
+  <text x="484" y="350" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="11.8" font-weight="700">ARM64 Python 3.12 · build_agentcore_zip.py</text>
+  <text x="484" y="374" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12.8">• OpenRouter LLM (Azure OpenAI compatible)</text>
+  <text x="484" y="395" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12.8">• Tavily Live Search + Open-Meteo Weather</text>
+  <text x="484" y="413" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5">Lazy /ping startup · Untrusted memory framing</text>
+
+  <rect x="466" y="442" width="342" height="92" rx="12" fill="#e4f2eb" stroke="#14171f" stroke-width="1.5"/>
+  <text x="484" y="470" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="800">Amazon Bedrock Guardrails</text>
+  <text x="484" y="492" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">bedrock-runtime:apply_guardrail</text>
+  <text x="484" y="514" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5">Fail-closed blocking &amp; output masking</text>
+
+  <line x1="637" y1="280" x2="637" y2="296" stroke="#14171f" stroke-width="2" marker-end="url(#wInk)"/>
+  <line x1="637" y1="422" x2="637" y2="438" stroke="#14171f" stroke-width="2" marker-end="url(#wInk)"/>
+
+  <!-- Arrows Zone 2 -> Zone 3 -->
+  <line x1="836" y1="264" x2="884" y2="264" stroke="#14171f" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#wInk)"/>
+  <line x1="836" y1="392" x2="884" y2="392" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#wBlue)"/>
+  <line x1="836" y1="504" x2="884" y2="504" stroke="#14171f" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#wInk)"/>
+
+  <!-- ZONE 3: AWS Stateful Services -->
+  <rect x="896" y="176" width="344" height="384" rx="18" fill="#14171f"/>
+  <rect x="890" y="170" width="344" height="384" rx="18" fill="#e4f2eb" stroke="#14171f" stroke-width="1.8"/>
+  <text x="912" y="200" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="12.2" font-weight="700">③ AWS SECURITY &amp; MEMORY</text>
+
+  <rect x="912" y="218" width="300" height="92" rx="12" fill="#f5efe4" stroke="#14171f" stroke-width="1.5"/>
+  <text x="930" y="246" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="800">AWS Secrets Manager &amp; IAM</text>
+  <text x="930" y="268" fill="#92400e" font-family="ui-monospace, Consolas, monospace" font-size="11.8" font-weight="700">capstone/agent/api-keys</text>
+  <text x="930" y="292" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12">Least-privilege GetSecretValue · Zero baked keys</text>
+
+  <rect x="912" y="330" width="300" height="122" rx="12" fill="#ffffff" stroke="#14171f" stroke-width="1.6"/>
+  <text x="930" y="358" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="800">AgentCore Memory (STM + LTM)</text>
+  <text x="930" y="380" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="11.3" font-weight="700">/strategies/{id}/actors/{actorId}/</text>
+  <text x="930" y="404" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12.2">• STM: CreateEvent / ListEvents (session)</text>
+  <text x="930" y="424" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12">• LTM: User Prefs (RetrieveMemoryRecords)</text>
+  <text x="930" y="442" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5">Cross-session recall verified · 15/15 tests</text>
+
+  <rect x="912" y="470" width="300" height="64" rx="12" fill="#e6f0fa" stroke="#14171f" stroke-width="1.4"/>
+  <text x="930" y="496" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="15" font-weight="800">CloudWatch Safe Diagnostics</text>
+  <text x="930" y="518" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="11.6" font-weight="700">[LTM RETRIEVE] matches=N (count-only)</text>
+
+  <!-- Bottom Verification KPI Bar -->
+  <rect x="44" y="584" width="1192" height="92" rx="16" fill="#edf0f5" stroke="#14171f" stroke-width="1.7"/>
+
+  <text x="72" y="616" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ARM64 CROSS-BUILD</text>
+  <text x="72" y="642" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="15.5" font-weight="800">Windows → Linux ARM64</text>
+  <text x="72" y="661" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="12">Py3.12 wheels packaged cleanly</text>
+
+  <line x1="355" y1="602" x2="355" y2="658" stroke="#14171f" stroke-opacity="0.2" stroke-width="1.5"/>
+
+  <text x="380" y="616" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">MEMORY &amp; ISOLATION</text>
+  <text x="380" y="642" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="15.5" font-weight="800">STM + LTM Verified (15/15)</text>
+  <text x="380" y="661" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="12">SHA-256 sub hash · untrusted framing</text>
+
+  <line x1="670" y1="602" x2="670" y2="658" stroke="#14171f" stroke-opacity="0.2" stroke-width="1.5"/>
+
+  <text x="695" y="616" fill="#92400e" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">AUTH &amp; HOSTING</text>
+  <text x="695" y="642" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="15.5" font-weight="800">Cognito PKCE + Lightsail</text>
+  <text x="695" y="661" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="12">Custom callback bridge + Caddy TLS</text>
+
+  <line x1="975" y1="602" x2="975" y2="658" stroke="#14171f" stroke-opacity="0.2" stroke-width="1.5"/>
+
+  <text x="1000" y="616" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">LLM PORTABILITY</text>
+  <text x="1000" y="642" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="15.5" font-weight="800">OpenRouter · Azure-Ready</text>
+  <text x="1000" y="661" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="12">Tavily + Open-Meteo + Secrets Mgr</text>
+</svg>

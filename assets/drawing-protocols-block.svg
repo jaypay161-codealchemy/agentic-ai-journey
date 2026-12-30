@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <pattern id="gP" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#94a3b8" fill-opacity="0.35"/>
+    </pattern>
+    <marker id="aInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#14171f"/>
+    </marker>
+    <marker id="aBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#ffffff"/>
+  <rect width="1280" height="720" fill="url(#gP)"/>
+  <rect x="14" y="14" width="1252" height="692" rx="20" fill="none" stroke="#14171f" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="46" y="36" width="420" height="28" rx="14" fill="#f5efe4" stroke="#14171f" stroke-width="1.4"/>
+  <text x="256" y="55" text-anchor="middle" fill="#92400e" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">✦ BLOCK DIAGRAM · COURSES 6 &amp; 7 PROTOCOLS</text>
+  <text x="46" y="102" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="32" font-weight="800">Breaking Out of Single Scripts: A2A Microservices + FastMCP Tool Hub</text>
+  <text x="46" y="130" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="15">Standardizing Agent ↔ Agent delegation over JSON-RPC (A2A) and Agent ↔ Tool execution over Model Context Protocol (MCP).</text>
+
+  <!-- LEFT: A2A -->
+  <rect x="52" y="160" width="570" height="432" rx="18" fill="#14171f"/>
+  <rect x="46" y="154" width="570" height="432" rx="18" fill="#e6f0fa" stroke="#14171f" stroke-width="1.8"/>
+  <text x="68" y="184" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">PATTERN 1 · DISTRIBUTED A2A PROTOCOL (AGENT ↔ AGENT)</text>
+  <text x="68" y="206" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="13">Two separate Starlette/Uvicorn servers — zero shared Python imports or memory</text>
+
+  <rect x="68" y="228" width="164" height="92" rx="12" fill="#ffffff" stroke="#14171f" stroke-width="1.5"/>
+  <text x="84" y="254" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">① CLIENT</text>
+  <text x="84" y="278" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="800">client.py</text>
+  <text x="84" y="300" fill="#334155" font-family="system-ui, Segoe UI, sans-serif" font-size="12">Discovers both cards</text>
+
+  <line x1="232" y1="274" x2="270" y2="274" stroke="#14171f" stroke-width="2.2" marker-end="url(#aInk)"/>
+
+  <rect x="276" y="228" width="318" height="118" rx="12" fill="#ffffff" stroke="#14171f" stroke-width="1.7"/>
+  <text x="294" y="254" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">② SERVER + CLIENT · 127.0.0.1:9100</text>
+  <text x="294" y="278" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="800">Orchestrator Agent</text>
+  <text x="294" y="302" fill="#334155" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5">Drafts ≤90-word answer locally via Groq</text>
+  <text x="294" y="322" fill="#334155" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5">Revises draft with critique → provenance report</text>
+
+  <line x1="435" y1="346" x2="435" y2="394" stroke="#2563eb" stroke-width="2.3" stroke-dasharray="5 4" marker-end="url(#aBlue)"/>
+  <rect x="68" y="352" width="330" height="44" rx="10" fill="#f5efe4" stroke="#14171f" stroke-width="1.4"/>
+  <text x="233" y="379" text-anchor="middle" fill="#14171f" font-family="ui-monospace, Consolas, monospace" font-size="11.8" font-weight="700">GET /.well-known/agent-card.json + JSON-RPC</text>
+
+  <rect x="276" y="402" width="318" height="106" rx="12" fill="#e4f2eb" stroke="#14171f" stroke-width="1.7"/>
+  <text x="294" y="428" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">③ PEER SPECIALIST · 127.0.0.1:9101</text>
+  <text x="294" y="452" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="800">Reviewer Agent</text>
+  <text x="294" y="476" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5">Independent HTTP process critiquing clarity,</text>
+  <text x="294" y="494" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5">accuracy &amp; gaps over A2A TaskState updates</text>
+
+  <rect x="68" y="524" width="526" height="44" rx="10" fill="#ffffff" stroke="#14171f" stroke-width="1.4"/>
+  <text x="86" y="551" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5"><tspan fill="#1d4ed8" font-weight="700">+ MAF Group Chat:</tspan> Engineer, Security &amp; PM moderated until explicit CONSENSUS:</text>
+
+  <!-- RIGHT: FASTMCP -->
+  <rect x="656" y="160" width="578" height="432" rx="18" fill="#14171f"/>
+  <rect x="650" y="154" width="578" height="432" rx="18" fill="#f5efe4" stroke="#14171f" stroke-width="1.8"/>
+  <text x="672" y="184" fill="#92400e" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">PATTERN 2 · MODEL CONTEXT PROTOCOL (AGENT ↔ TOOLS)</text>
+  <text x="672" y="206" fill="#475569" font-family="system-ui, Segoe UI, sans-serif" font-size="13">Build the domain intelligence server once — plug into IDEs, LangGraph &amp; n8n</text>
+
+  <rect x="672" y="228" width="168" height="72" rx="11" fill="#ffffff" stroke="#14171f" stroke-width="1.5"/>
+  <text x="688" y="254" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="14.5" font-weight="800">IDE Hosts</text>
+  <text x="688" y="274" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">Kilo / Antigravity</text>
+  <text x="688" y="290" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="10.5">stdio transport</text>
+
+  <rect x="672" y="312" width="168" height="72" rx="11" fill="#ffffff" stroke="#14171f" stroke-width="1.5"/>
+  <text x="688" y="338" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="14.5" font-weight="800">LangGraph / AG</text>
+  <text x="688" y="358" fill="#1d4ed8" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">Multi-MCP Client</text>
+  <text x="688" y="374" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Local + Exa SSE</text>
+
+  <rect x="672" y="396" width="168" height="72" rx="11" fill="#ffffff" stroke="#14171f" stroke-width="1.5"/>
+  <text x="688" y="422" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="14.5" font-weight="800">n8n 16-Node</text>
+  <text x="688" y="442" fill="#92400e" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">Research → Docs</text>
+  <text x="688" y="458" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="10.5">MCP Client Node</text>
+
+  <line x1="840" y1="264" x2="880" y2="334" stroke="#14171f" stroke-width="2" marker-end="url(#aInk)"/>
+  <line x1="840" y1="348" x2="880" y2="348" stroke="#14171f" stroke-width="2" marker-end="url(#aInk)"/>
+  <line x1="840" y1="432" x2="880" y2="364" stroke="#14171f" stroke-width="2" marker-end="url(#aInk)"/>
+
+  <rect x="886" y="228" width="320" height="240" rx="14" fill="#e4f2eb" stroke="#14171f" stroke-width="1.8"/>
+  <text x="904" y="256" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">MARKETINTEL FASTMCP SERVER</text>
+  <text x="904" y="280" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="15.5" font-weight="800">5 Typed Tools + Resource + Prompt</text>
+  <text x="904" y="306" fill="#1e293b" font-family="ui-monospace, Consolas, monospace" font-size="12">• company_overview</text>
+  <text x="904" y="328" fill="#1e293b" font-family="ui-monospace, Consolas, monospace" font-size="12">• list_competitors</text>
+  <text x="904" y="350" fill="#1e293b" font-family="ui-monospace, Consolas, monospace" font-size="12">• product_portfolio (≤2k cap)</text>
+  <text x="904" y="372" fill="#1e293b" font-family="ui-monospace, Consolas, monospace" font-size="12">• pricing_snapshot</text>
+  <text x="904" y="394" fill="#1e293b" font-family="ui-monospace, Consolas, monospace" font-size="12">• recent_news_pulse</text>
+  <rect x="904" y="414" width="284" height="38" rx="8" fill="#ffffff" stroke="#14171f" stroke-width="1.4"/>
+  <text x="1046" y="438" text-anchor="middle" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">check_mcp.py: DemoCo $0 Offline Test</text>
+
+  <rect x="672" y="486" width="534" height="82" rx="11" fill="#ffffff" stroke="#14171f" stroke-width="1.4"/>
+  <text x="690" y="512" fill="#92400e" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">WHY THIS UPGRADED HOW I DESIGN AGENT SYSTEMS</text>
+  <text x="690" y="536" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5">Separating tools behind MCP and peer agents behind A2A eliminates N×M integration</text>
+  <text x="690" y="555" fill="#1e293b" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5">rewrites — directly enabling my Capstone 1 shared server across n8n and CrewAI.</text>
+
+  <!-- Bottom strip -->
+  <rect x="46" y="616" width="1184" height="62" rx="14" fill="#edf0f5" stroke="#14171f" stroke-width="1.6"/>
+  <text x="638" y="653" text-anchor="middle" fill="#14171f" font-family="system-ui, Segoe UI, sans-serif" font-size="15.5" font-weight="600">
+    <tspan fill="#1d4ed8" font-weight="800">A2A</tspan> standardizes Agent-to-Agent delegation  ·  <tspan fill="#92400e" font-weight="800">MCP</tspan> standardizes Agent-to-Tool access  ·  <tspan fill="#065f46" font-weight="800">Offline Harnesses</tspan> verify at $0 cost
+  </text>
+</svg>

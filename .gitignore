@@ -1,0 +1,38 @@
+# Secrets & Environment Variables (NEVER commit)
+.env
+.env.*
+*.env
+*.key
+*.pem
+
+# Python Virtual Environments & Caches
+.venv/
+venv/
+myenv/
+env/
+__pycache__/
+*.pyc
+.cache/
+*.db
+*.sqlite*
+
+# Vector Stores & Binary Artifacts
+*.faiss
+*.pkl
+
+# Course Archives & Proprietary Materials (keep private)
+*.zip
+*.pdf
+!assets/JAYESH-PAWADE.pdf
+*.docx
+
+# Personal Config & Private LinkedIn Drafts (keep local)
+profile-config.js
+profile-config.json
+creator-kit/
+
+# OS & Editor Noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
